@@ -2,11 +2,10 @@ SOURCE: https://pmdc.pk/
 
 Registration Online
 New!
-An Online Portal for our Doctors to cater their regulatory requirements so they can primarily focus of healthcare of the mankind. All Registrations, Credentialing, Verification & Licensing needs can be addressed in minutes through your Digital Platform.
+The Registration Portal is a comprehensive online platform that enables medical and dental professionals to access PM&DC services relating to registration, licensing, credential verification, and allied matters. It allows users to submit applications, make payments online, and track the status of their applications.
 Click Here
-Other Services
-Restoration of Deleted Basic Postgraduate Qualifications, Attestation/Verification of License or Certificate of Good Standing, Verification of CT Form OR Verification of Practical Experience/CGS(ECFMG/EPIC)
-Click Here
+Complaints Portal
+The PM&DC Complaint Portal is a dedicated platform for lodging complaints regarding registration, licensing, verification, student affairs and other services. Users may submit complaints along with supporting documents and monitor their progress. The portal is designed to promote transparency and facilitate the timely resolution of grievances.
 Complaints Portal
 EXAM REGISTRATION
 An interactive portal for the Registration of  NEB & MDCAT
@@ -15,7 +14,7 @@ Click Here for NEB
 ECFMG Website
 MDCAT 2026
 Institution Online
-A Single Portal for Colleges & Universities to have an effective communication with the Council and to enable timely processing of our students and doctors registration and Licensing needs.
+The Institution Online Portal is a single, dedicated platform that enables medical and dental colleges and universities to communicate effectively with PM&DC. It facilitates the timely processing of matters related to student registration and the registration and licensing of doctors.
 Click Here
 Institutions & Qualifications
 Pakistan Medical &  Dental Council Act 2022
@@ -28,14 +27,14 @@ Landmark Achievement
 PM&DC Achieves Accreditation from World Federation for Medical Education (WFME)
 This recognition underscores PM&DC's commitment to ensuring the highest standards of medical education within Pakistan.
 Read More
-Last Updated: 09/09/2026 05:24:43 PM
-Public Notice Regarding Extension of Online Registration Portal for NRE
-Last Updated: 21/08/2026 03:13:22 PM
-Public Notice Regarding Opening of Online Registration Portal for NRE
-Last Updated: 20/08/2026 05:12:25 PM
-Public Notice Regarding Extension of Online Registration Portal for NEB
-Last Updated: 17/08/2026 12:03:20 PM
-INCLUSION OF LIAQUAT COLLEGE OF MEDICINE & DENTISTRY, UNDER SECTION 25 OF PM&DC ACT,2O22
+Last Updated: 05/01/2027 12:00:00 AM
+Notification -Timelines Extension for Admission 2026-27
+Last Updated: 21/12/2026 04:08:51 PM
+Public Alert
+Last Updated: 07/12/2026 03:46:01 PM
+Admission Deadlines 2026-27
+Last Updated: 02/12/2026 04:53:18 PM
+Tuition Fee Notification 1-12-2026
 View More
 Statistical Data of the Total Medical & Dental Practitioners registered with Pakistan Medical & Dental Council
 366443
@@ -53,9 +52,9 @@ Female Dental Practitioners
 163723
 Female Medical Practitioners
 Search for Doctors Online
-Search for Any Doctor in Practitioners Register by Registration Number, Full Name or Father Name to see the License Validity and Registered Qualifications.
+The Online Doctor Search facility enables users to search the Register of Practitioners by registration number, full name, or father's name. It displays the registered qualifications of medical and dental practitioners and the validity of their licences.
 Search for Faculty Online
-Search for Any Medical or Dental Faculty Member across Pakistan by Registration Number or Full Name.
+The Online Faculty Search facility enables users to search for medical and dental faculty members across Pakistan by registration number or full name.
 Search for Student Registration
 Search to Verify the Student Registration of any Pakistani Medical or Dental College student with Pakistan Medical & Dental Council by Registration Number/CNIC, Full Name or Father Name
 Search for

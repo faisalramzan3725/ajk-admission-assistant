@@ -9,11 +9,11 @@ Ex-FATA applicants must submit domicile verification from the respective Deputy/
 Applicants applying on Federal Government Employment (FGE) quota seats must submit the FGE certificate from the respective Federal Government institution/department as per the specimen on the SZABMU admission website
 Eligibility Criteria
 In accordance with “
-PM&DC Medical and Dental Undergraduate Education (Admissions, Curriculum and Conduct) Policy and Regulations 2025
+PM&DC Medical and Dental Undergraduate Education (Admissions, Curriculum and Conduct) Policy and Regulations 2026
 ”, the basic eligibility criteria for admissions are as follows
 The applicant has scored
 minimum Fifty Five Percent (55%) marks
-in the MDCAT 2026 examination conducted by the Pakistan Medical and Dental Council
+in the MDCAT 2024, 2025, 2026 examination conducted by the Pakistan Medical and Dental Council of respetive region/domicile
 obtained a Higher Secondary School Certificate qualification ("HSSC") or an equivalent 12th grade qualification recognized in Pakistan and having obtained a minimum of
 Sixty Percent (60%) marks therein
 , or a higher percentage as may be notified by the Medical and Dental Council; and
@@ -24,7 +24,7 @@ F.Sc(Pre-Medical)/HSSC/Equivalent = 40%
 SSC/Matriculation/Equivalent = 10%
 No candidate shall be considered eligible on merit if the candidate has not acquired a
 1. Minimum 60% marks, in HSSC or F.Sc (Pre-medical) or equivalent examination having minimum twelve years of education, and
-2. Minimum 55% marks in the MDCAT 2026 examination conducted by the Pakistan Medical and Dental Council
+2. Minimum 55% marks in the MDCAT 2024, 2025, 2026 examination conducted by the Pakistan Medical and Dental Council of respetive region/domicile
 Mandatory Documents Required
 For All
 Recent Passport size color photograph of the applicant with blue background.
@@ -64,6 +64,10 @@ Foreign applicant shall upload proof of residence and proof of study from the la
 Foreign applicant must upload one of the following document:
 valid Iqama / Residence Permit / Green Card / Foreign Passport
 The applicant is solely responsible for uploading the correct documents in the appropriate manner. Failure to upload the correct documents will lead to the rejection of the applicant application without any notice for which the university shall not be responsible.
+Admission Cancellation
+The applicant is solely responsible for uploading the correct documents in the appropriate manner. Failure to upload the correct documents will lead to the rejection of the applicant application without any notice for which the university shall not be responsible.
+The University shall cancel any provisional admission where the credentials of a student are not verified at any stage of the process.
+A student who is found to have forged their secondary school certificate, high school certificate / degree or presented a false document shall be barred from applying to any medical or dental college in Pakistan in the future and the admission of the applicant shall stand cancelled.
 Revised Seats Allocation for Federal Medical College, Islamabad
 Open Merit
 06
